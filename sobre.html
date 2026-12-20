@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Sobre Nós — SERVIX</title>
-<meta name="description" content="Conheça a SERVIX: uma empresa que conecta pessoas e empresas a serviços presenciais, tecnologia e inteligência artificial." />
-<meta name="theme-color" content="#7C3AED" />
+<title>Sobre — SERVIX</title>
+<meta name="description" content="Conheça a SERVIX: quem somos, nossa missão e como profissionais podem fazer parte da nossa rede." />
+<meta name="theme-color" content="#1D4ED8" />
 <link rel="icon" type="image/png" href="https://i.postimg.cc/QxPKh1kx/83fb69c1-108b-4dad-8e00-5b7ead62e1db.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,10 +15,10 @@
 :root{
   --blue:#1D4ED8;--blue-dark:#1D3F9E;--blue-light:#3B82F6;--cyan:#06B6D4;
   --green:#16A34A;--green-light:#22C55E;--green-dark:#15803D;
-  --yellow:#EAB308;--yellow-light:#FACC15;
-  --orange:#F97316;--orange-light:#FB923C;
+  --yellow:#EAB308;
+  --orange:#F97316;
   --red:#EF4444;
-  --purple:#7C3AED;--purple-light:#8B5CF6;--purple-dark:#6D28D9;
+  --purple:#7C3AED;--purple-light:#8B5CF6;
   --pink:#EC4899;
   --whats:#25D366;--whats-dark:#128C7E;
   --ink-900:#0B1220;--ink-800:#1E293B;--ink-700:#334155;--ink-500:#64748B;
@@ -52,8 +52,8 @@ p:last-child{margin-bottom:0}
 .nav{margin-left:auto}
 .nav-list{display:flex;align-items:center;gap:4px}
 .nav-link{display:block;padding:10px 14px;border-radius:var(--radius-full);font-size:.93rem;font-weight:600;color:var(--ink-700);transition:all .2s}
-.nav-link:hover{color:var(--purple);background:#F5F3FF}
-.nav-link.is-active{color:#fff;background:linear-gradient(135deg,var(--purple),var(--purple-dark))}
+.nav-link:hover{color:var(--blue);background:#EEF3FF}
+.nav-link.is-active{color:#fff;background:linear-gradient(135deg,var(--blue),var(--blue-dark))}
 .nav-cta{display:none}
 .header-actions{display:flex;align-items:center;gap:8px;margin-left:8px}
 .menu-toggle{display:none;width:44px;height:44px;border-radius:12px;position:relative;margin-left:auto;border:1px solid var(--ink-200);background:#fff}
@@ -79,87 +79,46 @@ p:last-child{margin-bottom:0}
 .btn-light{background:#fff;color:var(--blue-dark);box-shadow:0 10px 30px rgba(15,23,42,.08)}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;margin-bottom:18px;border-radius:var(--radius-full);font-size:.82rem;font-weight:700;text-transform:uppercase}
 .eyebrow-dot{width:7px;height:7px;border-radius:50%;background:currentColor}
-.eyebrow--purple{background:#F5F3FF;color:var(--purple-dark)}
+.eyebrow--blue{background:#EEF3FF;color:var(--blue-dark)}
+.eyebrow--green{background:#F0FDF4;color:var(--green-dark)}
 .section-head{max-width:760px;margin:0 auto clamp(40px,5vw,60px);text-align:center}
 .page-hero{padding:clamp(56px,8vw,100px) 0 clamp(40px,5vw,60px);background:
-  radial-gradient(900px 500px at 90% -10%,rgba(124,58,237,.18),transparent 60%),
-  radial-gradient(700px 500px at 5% 100%,rgba(6,182,212,.15),transparent 60%),
+  radial-gradient(900px 500px at 90% -10%,rgba(29,78,216,.18),transparent 60%),
+  radial-gradient(700px 500px at 5% 100%,rgba(34,197,94,.14),transparent 60%),
   linear-gradient(180deg,#fff,#F7F9FC);text-align:center;position:relative;overflow:hidden}
 .page-hero .container{position:relative;z-index:2;max-width:900px}
 .breadcrumb{display:inline-flex;gap:8px;font-size:.85rem;color:var(--ink-500);margin-bottom:20px}
-.breadcrumb a{color:var(--purple);font-weight:600}
+.breadcrumb a{color:var(--blue);font-weight:600}
 .breadcrumb strong{color:var(--ink-700)}
 .page-hero h1{margin-bottom:16px}
 .page-hero p{font-size:1.05rem;max-width:680px;margin:0 auto;color:var(--ink-700)}
-.about-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(32px,5vw,64px);align-items:center}
-.about-copy h2{margin-bottom:18px}
-.about-copy p{font-size:1.02rem;color:var(--ink-700)}
-.about-list{display:grid;gap:14px;margin:22px 0}
-.about-list li{display:flex;gap:12px;align-items:flex-start;font-size:.96rem;color:var(--ink-700);line-height:1.55}
-.about-list li:nth-child(4n+1) .ic{background:#EEF3FF;color:var(--blue)}
-.about-list li:nth-child(4n+2) .ic{background:#F0FDF4;color:var(--green-dark)}
-.about-list li:nth-child(4n+3) .ic{background:#F5F3FF;color:var(--purple)}
-.about-list li:nth-child(4n+4) .ic{background:#FFF7ED;color:var(--orange)}
-.about-list .ic{width:24px;height:24px;padding:4px;border-radius:50%;flex-shrink:0;stroke-width:2.4}
-.about-list strong{color:var(--ink-900)}
-.about-visual{display:grid;gap:16px}
-.about-card{padding:26px;border-radius:22px;color:#fff;box-shadow:0 20px 50px rgba(15,23,42,.15);transition:transform .3s;position:relative;overflow:hidden}
-.about-card::before{content:"";position:absolute;top:-60px;right:-60px;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.08)}
-.about-card:hover{transform:translateY(-6px)}
-.about-card h3{margin-bottom:8px;color:#fff;font-size:1.1rem}
-.about-card p{margin:0;color:rgba(255,255,255,.92);font-size:.94rem}
-.about-card--blue{background:linear-gradient(140deg,var(--blue),var(--blue-dark))}
-.about-card--green{background:linear-gradient(140deg,var(--green-light),var(--green-dark))}
-.about-card--purple{background:linear-gradient(140deg,var(--purple-light),var(--purple-dark))}
-.about-card--orange{background:linear-gradient(140deg,var(--orange),var(--orange-light))}
-.about-ic{width:52px;height:52px;display:grid;place-items:center;border-radius:16px;background:rgba(255,255,255,.18);margin-bottom:16px;position:relative}
-.about-ic .ic{width:26px;height:26px;color:#fff}
-.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.value-card{padding:28px 24px;background:#fff;border:2px solid var(--ink-100);border-radius:22px;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s}
-.value-card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(15,23,42,.1);border-color:var(--vc)}
-.value-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--vc)}
-.value-card:nth-child(6n+1){--vc:var(--blue)}
-.value-card:nth-child(6n+2){--vc:var(--green)}
-.value-card:nth-child(6n+3){--vc:var(--yellow)}
-.value-card:nth-child(6n+4){--vc:var(--red)}
-.value-card:nth-child(6n+5){--vc:var(--purple)}
-.value-card:nth-child(6n+6){--vc:var(--orange)}
-.value-card .vc-icon{width:52px;height:52px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(135deg,var(--vc),var(--blue-light));color:#fff;margin-bottom:16px}
-.value-card .vc-icon .ic{width:24px;height:24px}
-.value-card h3{margin-bottom:8px}
-.value-card p{font-size:.92rem;margin:0}
-.timeline{position:relative;max-width:820px;margin:0 auto;padding-left:32px}
-.timeline::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;border-radius:2px;background:linear-gradient(180deg,var(--blue),var(--cyan),var(--green),var(--yellow),var(--orange),var(--red),var(--pink),var(--purple))}
-.tl-item{position:relative;padding:0 0 32px 32px}
-.tl-item:last-child{padding-bottom:0}
-.tl-dot{position:absolute;left:-32px;top:6px;width:22px;height:22px;border-radius:50%;background:#fff;border:4px solid var(--tl,var(--blue));box-shadow:0 0 0 6px var(--tlg,rgba(29,78,216,.12))}
-.tl-item:nth-child(1){--tl:var(--blue);--tlg:rgba(29,78,216,.12)}
-.tl-item:nth-child(2){--tl:var(--green);--tlg:rgba(22,163,74,.12)}
-.tl-item:nth-child(3){--tl:var(--yellow);--tlg:rgba(234,179,8,.15)}
-.tl-item:nth-child(4){--tl:var(--purple);--tlg:rgba(124,58,237,.12)}
-.tl-content h3{margin-bottom:6px}
-.tl-content p{margin:0;font-size:.95rem}
-.pro-box{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(30px,4vw,60px);align-items:center;padding:clamp(30px,4vw,50px);background:linear-gradient(140deg,#0B1220,var(--purple-dark) 45%,var(--blue-dark));border-radius:28px;color:#fff;position:relative;overflow:hidden}
-.pro-box::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 90% 10%,rgba(250,204,21,.2),transparent 45%),radial-gradient(circle at 10% 90%,rgba(37,211,102,.18),transparent 45%);pointer-events:none}
-.pro-box > *{position:relative;z-index:2}
-.pro-copy h2{color:#fff;margin-bottom:14px}
-.pro-copy p{color:#D6E0F5;font-size:1.02rem;margin-bottom:24px}
-.pro-visual{display:grid;gap:14px}
-.pro-card{display:flex;align-items:center;gap:14px;padding:16px 18px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;backdrop-filter:blur(6px);color:#fff;transition:transform .2s,background .2s}
-.pro-card:hover{transform:translateX(6px);background:rgba(255,255,255,.14)}
-.pro-card strong{display:block;font-size:.94rem}
-.pro-card small{color:#B9C7E4;font-size:.8rem}
-.hv-ic{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;flex-shrink:0}
-.hv-ic--blue{background:rgba(29,78,216,.25);color:#7EA6FF}
-.hv-ic--green{background:rgba(34,197,94,.22);color:#4ADE80}
-.hv-ic--orange{background:rgba(249,115,22,.22);color:#FB923C}
-.hv-ic .ic{width:22px;height:22px}
-.section--cta{background:linear-gradient(140deg,var(--purple-dark),var(--purple) 45%,var(--pink));position:relative;overflow:hidden;padding:clamp(50px,6vw,80px) 0}
-.section--cta::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 90% 10%,rgba(250,204,21,.25),transparent 45%),radial-gradient(circle at 10% 90%,rgba(6,182,212,.2),transparent 45%);pointer-events:none}
+.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,5vw,64px);align-items:center}
+.about-card{background:#fff;border:2px solid var(--ink-100);border-radius:22px;padding:30px 26px;box-shadow:0 8px 24px rgba(15,23,42,.05)}
+.about-card h3{margin-bottom:10px}
+.about-card p{font-size:.95rem}
+.about-list{display:grid;gap:12px;margin-top:18px}
+.about-list li{display:flex;align-items:flex-start;gap:12px;font-size:.93rem;color:var(--ink-700)}
+.about-list .ic{width:22px;height:22px;padding:3px;border-radius:50%;background:#EEF3FF;color:var(--blue-dark);stroke-width:2.4;flex-shrink:0}
+.pro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pro-card{padding:28px 24px;background:#fff;border:2px solid var(--ink-100);border-radius:22px;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s}
+.pro-card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(15,23,42,.1);border-color:var(--pc)}
+.pro-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--pc)}
+.pro-card:nth-child(6n+1){--pc:var(--blue)}
+.pro-card:nth-child(6n+2){--pc:var(--green)}
+.pro-card:nth-child(6n+3){--pc:var(--yellow)}
+.pro-card:nth-child(6n+4){--pc:var(--orange)}
+.pro-card:nth-child(6n+5){--pc:var(--purple)}
+.pro-card:nth-child(6n+6){--pc:var(--red)}
+.pro-card .pc-icon{width:52px;height:52px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(135deg,var(--pc),var(--blue-light));color:#fff;margin-bottom:16px}
+.pro-card .pc-icon .ic{width:24px;height:24px}
+.pro-card h3{margin-bottom:8px}
+.pro-card p{font-size:.92rem;margin:0}
+.section--cta{background:linear-gradient(140deg,var(--blue-dark),var(--blue) 45%,var(--purple));position:relative;overflow:hidden;padding:clamp(50px,6vw,80px) 0}
+.section--cta::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 90% 10%,rgba(250,204,21,.25),transparent 45%),radial-gradient(circle at 10% 90%,rgba(34,197,94,.2),transparent 45%);pointer-events:none}
 .section--cta .container{position:relative;z-index:2}
 .cta-box{max-width:760px;margin:0 auto;text-align:center}
 .cta-box h2{color:#fff;margin-bottom:14px}
-.cta-box p{color:#F5E0FF;font-size:1.05rem;margin-bottom:28px}
+.cta-box p{color:#D6E0F5;font-size:1.05rem;margin-bottom:28px}
 .cta-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .site-footer{background:var(--bg-dark);color:#B9C7E4;padding:70px 0 0;position:relative;overflow:hidden}
 .site-footer::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--blue),var(--cyan),var(--green),var(--yellow),var(--orange),var(--red),var(--pink),var(--purple))}
@@ -178,10 +137,9 @@ p:last-child{margin-bottom:0}
 .footer-legal a:hover{color:#fff}
 .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.3,1) var(--d,0s),transform .7s cubic-bezier(.2,.7,.3,1) var(--d,0s)}
 .js .reveal.is-in{opacity:1;transform:none}
-:focus-visible{outline:3px solid var(--purple);outline-offset:2px;border-radius:6px}
-
-@media (max-width:1024px){.values-grid{grid-template-columns:repeat(2,1fr)}.footer-top{grid-template-columns:1fr 1fr;gap:32px}}
-@media (max-width:900px){.about-grid{grid-template-columns:1fr}.pro-box{grid-template-columns:1fr}}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
+@media (max-width:1024px){.pro-grid{grid-template-columns:repeat(2,1fr)}.footer-top{grid-template-columns:1fr 1fr;gap:32px}}
+@media (max-width:900px){.about-grid{grid-template-columns:1fr}}
 @media (max-width:860px){
   :root{--header-h:64px}
   .header-actions{display:none}
@@ -203,22 +161,10 @@ p:last-child{margin-bottom:0}
   :root{--gutter:18px}
   .section{padding:48px 0}
   .section-head{margin-bottom:32px}
-  .values-grid{grid-template-columns:1fr}
-  .value-card{padding:22px 18px;border-radius:18px}
-  .vc-icon{width:46px;height:46px;border-radius:14px}
-  .vc-icon .ic{width:22px;height:22px}
-  .about-card{padding:22px 18px}
-  .about-card h3{font-size:1rem}
-  .about-ic{width:46px;height:46px;border-radius:14px;margin-bottom:14px}
-  .about-ic .ic{width:22px;height:22px}
-  .about-list li{font-size:.9rem}
-  .about-list .ic{width:22px;height:22px}
-  .timeline{padding-left:24px}
-  .tl-item{padding:0 0 26px 24px}
-  .tl-dot{left:-24px;width:18px;height:18px;border-width:3px}
-  .pro-box{padding:26px 20px;border-radius:22px}
-  .pro-card{padding:14px 14px;gap:12px}
-  .hv-ic{width:40px;height:40px}
+  .pro-grid{grid-template-columns:1fr}
+  .pro-card{padding:22px 18px;border-radius:18px}
+  .pc-icon{width:46px;height:46px;border-radius:14px}
+  .pc-icon .ic{width:22px;height:22px}
   .page-hero{padding:44px 0 36px}
   .cta-actions{flex-direction:column}
   .cta-actions .btn{width:100%}
@@ -230,6 +176,7 @@ p:last-child{margin-bottom:0}
   .eyebrow{font-size:.75rem;padding:6px 12px}
   .eyebrow-dot{width:6px;height:6px}
   .breadcrumb{font-size:.78rem;margin-bottom:14px}
+  .about-card{padding:22px 18px}
   input,select,textarea{font-size:16px !important}
 }
 @media (max-width:380px){
@@ -262,12 +209,12 @@ p:last-child{margin-bottom:0}
       </ul>
       <div class="nav-cta">
         <a class="btn btn-primary btn-block" href="equipe.html">Falar com a equipe</a>
-        <a class="btn btn-green btn-block" href="#profissionais">Quero ser profissional</a>
+        <a class="btn btn-green btn-block" href="sobre.html#profissionais">Quero ser profissional</a>
       </div>
     </nav>
     <div class="header-actions">
       <a class="btn btn-ghost" href="equipe.html">Falar com a equipe</a>
-      <a class="btn btn-green" href="#profissionais">Quero ser profissional</a>
+      <a class="btn btn-green" href="sobre.html#profissionais">Quero ser profissional</a>
     </div>
     <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-menu-toggle><span></span></button>
   </div>
@@ -277,100 +224,54 @@ p:last-child{margin-bottom:0}
 
   <section class="page-hero">
     <div class="container">
-      <nav class="breadcrumb"><a href="index.html">Início</a> <span>/</span> <strong>Sobre Nós</strong></nav>
-      <span class="eyebrow eyebrow--purple"><span class="eyebrow-dot"></span> Sobre a SERVIX</span>
-      <h1>Uma empresa para o seu <span style="background:linear-gradient(100deg,var(--purple),var(--pink),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent;">dia a dia</span></h1>
-      <p>Conectamos pessoas e empresas a profissionais e soluções para diferentes necessidades, unindo serviços presenciais, tecnologia e inteligência artificial.</p>
+      <nav class="breadcrumb"><a href="index.html">Início</a> <span>/</span> <strong>Sobre</strong></nav>
+      <span class="eyebrow eyebrow--blue"><span class="eyebrow-dot"></span> Quem somos</span>
+      <h1>Serviços, tecnologia e <span style="background:linear-gradient(100deg,var(--blue),var(--purple),var(--green));-webkit-background-clip:text;background-clip:text;color:transparent;">pessoas conectadas</span></h1>
+      <p>A SERVIX nasceu para conectar quem precisa a quem resolve — com tecnologia, inteligência artificial e profissionais qualificados.</p>
     </div>
   </section>
 
   <section class="section">
     <div class="container">
       <div class="about-grid">
-        <div class="about-copy reveal">
-          <h2>Nossa proposta</h2>
-          <p>A SERVIX nasceu para simplificar a forma como pessoas e empresas encontram soluções. Trabalhamos com dois grandes segmentos:</p>
+        <div class="reveal">
+          <span class="eyebrow eyebrow--blue"><span class="eyebrow-dot"></span> Nossa missão</span>
+          <h2>Simplificar o dia a dia de pessoas e empresas</h2>
+          <p>Reunimos em um só lugar serviços presenciais, soluções tecnológicas e inteligência artificial, com atendimento próximo e personalizado.</p>
           <ul class="about-list">
-            <li><svg class="ic"><use href="#i-check"/></svg> <span><strong>Serviços presenciais e manuais</strong> — limpeza, manutenção, reparos, jardinagem, cuidados e muito mais.</span></li>
-            <li><svg class="ic"><use href="#i-check"/></svg> <span><strong>Tecnologia, serviços digitais e IA</strong> — sites, sistemas, automações, chatbots e soluções personalizadas.</span></li>
-            <li><svg class="ic"><use href="#i-check"/></svg> <span><strong>Atendimento para pessoas e empresas</strong> — sob demanda ou com contratos recorrentes.</span></li>
-            <li><svg class="ic"><use href="#i-check"/></svg> <span><strong>Propostas personalizadas</strong> — cada cliente recebe uma solução sob medida.</span></li>
+            <li><svg class="ic"><use href="#i-check"/></svg> Profissionais qualificados e verificados</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> Tecnologia e IA aplicadas a problemas reais</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> Atendimento humano e transparente</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> Soluções para casas, pessoas e empresas</li>
           </ul>
-          <p>Nosso objetivo é conectar você a profissionais e soluções com praticidade, confiança e tecnologia aplicada a problemas reais.</p>
         </div>
-
-        <div class="about-visual reveal" style="--d:.1s">
-          <div class="about-card about-card--blue">
-            <span class="about-ic"><svg class="ic"><use href="#i-home"/></svg></span>
-            <h3>Serviços presenciais</h3>
-            <p>Para o seu dia a dia, sua casa e sua empresa.</p>
-          </div>
-          <div class="about-card about-card--green">
-            <span class="about-ic"><svg class="ic"><use href="#i-code"/></svg></span>
-            <h3>Tecnologia</h3>
-            <p>Sites, sistemas, suporte técnico e infraestrutura.</p>
-          </div>
-          <div class="about-card about-card--purple">
-            <span class="about-ic"><svg class="ic"><use href="#i-sparkles"/></svg></span>
-            <h3>Inteligência Artificial</h3>
-            <p>Automação e novas soluções digitais para o seu negócio.</p>
-          </div>
-          <div class="about-card about-card--orange">
-            <span class="about-ic"><svg class="ic"><use href="#i-briefcase"/></svg></span>
-            <h3>Contratos empresariais</h3>
-            <p>Serviços recorrentes ou sob demanda para empresas.</p>
-          </div>
+        <div class="about-card reveal" style="--d:.12s">
+          <h3>Um parceiro, várias soluções</h3>
+          <p>Da limpeza da casa ao desenvolvimento de um sistema com IA, a SERVIX conecta você à solução certa.</p>
+          <p>Nosso compromisso é entregar qualidade, confiança e praticidade em cada atendimento.</p>
+          <a class="btn btn-primary btn-lg" href="equipe.html" style="margin-top:10px">Falar com a equipe <svg class="ic"><use href="#i-arrow"/></svg></a>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--soft">
-    <div class="container">
-      <header class="section-head reveal">
-        <span class="eyebrow eyebrow--purple"><span class="eyebrow-dot"></span> Nossos valores</span>
-        <h2>O que nos move</h2>
-      </header>
-      <div class="values-grid">
-        <article class="value-card reveal"><span class="vc-icon"><svg class="ic"><use href="#i-shield"/></svg></span><h3>Confiança</h3><p>Comunicação clara e acompanhamento em todas as etapas do serviço.</p></article>
-        <article class="value-card reveal" style="--d:.06s"><span class="vc-icon"><svg class="ic"><use href="#i-bolt"/></svg></span><h3>Praticidade</h3><p>Facilitamos a busca por profissionais e soluções em um só lugar.</p></article>
-        <article class="value-card reveal" style="--d:.12s"><span class="vc-icon"><svg class="ic"><use href="#i-cpu"/></svg></span><h3>Tecnologia</h3><p>Soluções digitais e IA aplicadas ao dia a dia das pessoas.</p></article>
-        <article class="value-card reveal" style="--d:.18s"><span class="vc-icon"><svg class="ic"><use href="#i-users"/></svg></span><h3>Profissionalismo</h3><p>Conectamos clientes a prestadores comprometidos com o resultado.</p></article>
-        <article class="value-card reveal" style="--d:.24s"><span class="vc-icon"><svg class="ic"><use href="#i-sparkles"/></svg></span><h3>Inovação</h3><p>Tecnologia aplicada a problemas reais de pessoas e empresas.</p></article>
-        <article class="value-card reveal" style="--d:.3s"><span class="vc-icon"><svg class="ic"><use href="#i-layers"/></svg></span><h3>Variedade</h3><p>Diversos serviços em um só lugar, do residencial ao empresarial.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <header class="section-head reveal">
-        <span class="eyebrow eyebrow--purple"><span class="eyebrow-dot"></span> Nossa história</span>
-        <h2>Como a SERVIX trabalha</h2>
-      </header>
-      <div class="timeline">
-        <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-content"><h3>Um só lugar para tudo</h3><p>Reunimos serviços presenciais e digitais em uma única central, para facilitar a vida de quem precisa contratar.</p></div></div>
-        <div class="tl-item reveal" style="--d:.08s"><div class="tl-dot"></div><div class="tl-content"><h3>Conexão com profissionais</h3><p>Conectamos você a profissionais e prestadores de diferentes áreas de atuação.</p></div></div>
-        <div class="tl-item reveal" style="--d:.16s"><div class="tl-dot"></div><div class="tl-content"><h3>Tecnologia aplicada</h3><p>Desenvolvemos sites, sistemas, automações e soluções com inteligência artificial.</p></div></div>
-        <div class="tl-item reveal" style="--d:.24s"><div class="tl-dot"></div><div class="tl-content"><h3>Atendimento para empresas</h3><p>Contratos recorrentes ou sob demanda, sempre com proposta personalizada.</p></div></div>
       </div>
     </div>
   </section>
 
   <section class="section section--soft" id="profissionais">
     <div class="container">
-      <div class="pro-box reveal">
-        <div class="pro-copy">
-          <span class="eyebrow" style="background:rgba(255,255,255,.12);color:#DCE7FF"><span class="eyebrow-dot" style="background:#FACC15"></span> Para profissionais</span>
-          <h2>Você presta serviços? Faça parte da SERVIX.</h2>
-          <p>Cadastre seu trabalho e tenha a oportunidade de receber solicitações de clientes que precisam dos seus serviços.</p>
-          <a class="btn btn-light btn-lg" href="equipe.html">Quero ser profissional <svg class="ic"><use href="#i-arrow"/></svg></a>
-        </div>
-        <div class="pro-visual">
-          <div class="pro-card"><span class="hv-ic hv-ic--blue"><svg class="ic"><use href="#i-wrench"/></svg></span><div><strong>Cadastro profissional</strong><small>Áreas de atuação e região</small></div></div>
-          <div class="pro-card"><span class="hv-ic hv-ic--green"><svg class="ic"><use href="#i-chat"/></svg></span><div><strong>Solicitações de clientes</strong><small>Oportunidades próximas</small></div></div>
-          <div class="pro-card"><span class="hv-ic hv-ic--orange"><svg class="ic"><use href="#i-star"/></svg></span><div><strong>Reputação</strong><small>Avaliações após cada serviço</small></div></div>
-        </div>
+      <header class="section-head reveal">
+        <span class="eyebrow eyebrow--green"><span class="eyebrow-dot"></span> Para profissionais</span>
+        <h2>Quer fazer parte da rede SERVIX?</h2>
+        <p>Estamos sempre buscando profissionais qualificados para atender nossos clientes.</p>
+      </header>
+      <div class="pro-grid">
+        <article class="pro-card reveal"><span class="pc-icon"><svg class="ic"><use href="#i-users"/></svg></span><h3>Cadastro simples</h3><p>Fale com a nossa equipe e conte sobre a sua área de atuação.</p></article>
+        <article class="pro-card reveal" style="--d:.06s"><span class="pc-icon"><svg class="ic"><use href="#i-target"/></svg></span><h3>Demanda real</h3><p>Conectamos você a clientes que precisam do seu serviço.</p></article>
+        <article class="pro-card reveal" style="--d:.12s"><span class="pc-icon"><svg class="ic"><use href="#i-shield"/></svg></span><h3>Parceria transparente</h3><p>Comunicação clara e acompanhamento em cada atendimento.</p></article>
+      </div>
+      <div style="text-align:center;margin-top:36px">
+        <a class="btn btn-whats btn-lg" href="https://wa.me/5511913031275?text=Ol%C3%A1!%20Quero%20ser%20profissional%20SERVIX." target="_blank" rel="noopener">
+          <svg class="ic" style="width:20px;height:20px"><use href="#i-whatsapp"/></svg>
+          Quero ser profissional
+        </a>
       </div>
     </div>
   </section>
@@ -379,7 +280,7 @@ p:last-child{margin-bottom:0}
     <div class="container">
       <div class="cta-box reveal">
         <h2>Vamos conversar?</h2>
-        <p>Fale com a SERVIX e descubra como podemos ajudar você ou sua empresa.</p>
+        <p>Fale com a SERVIX e descubra como podemos ajudar você ou a sua empresa.</p>
         <div class="cta-actions">
           <a class="btn btn-light btn-lg" href="equipe.html">Falar com a equipe <svg class="ic"><use href="#i-arrow"/></svg></a>
           <a class="btn btn-whats btn-lg" href="https://wa.me/5511913031275" target="_blank" rel="noopener">
@@ -421,12 +322,11 @@ p:last-child{margin-bottom:0}
         <li><a href="tecnologia.html#ia">Inteligência Artificial</a></li>
         <li><a href="empresas.html">Serviços empresariais</a></li>
       </ul></nav>
-      <div class="footer-col">
-       
-        <ul>
-          
-        </ul>
-      </div>
+      <div class="footer-col"><h4>Atendimento</h4><ul>
+        <li><a href="equipe.html">Falar com a equipe</a></li>
+        <li><a href="https://wa.me/5511913031275" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="sobre.html#profissionais">Seja um profissional</a></li>
+      </ul></div>
     </div>
     <div class="footer-bottom">
       <p>&copy; <span data-year>2025</span> SERVIX. Todos os direitos reservados.</p>
@@ -444,21 +344,12 @@ p:last-child{margin-bottom:0}
 document.documentElement.classList.remove('no-js');
 document.documentElement.classList.add('js');
 var SPRITE='<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">'
-+'<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.6 12 3.5l9 7.1V20a1 1 0 0 1-1 1h-5.2v-6H9.2v6H4a1 1 0 0 1-1-1z"/></symbol>'
 +'<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.8 4.2 4.2L19 7.4"/></symbol>'
 +'<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.5 12h14M13 6.5l5.5 5.5L13 17.5"/></symbol>'
-+'<symbol id="i-code" viewBox="0 0 24 24"><path d="m9 8.5-4 3.5 4 3.5M15 8.5l4 3.5-4 3.5M13.4 4.8l-2.8 14.4"/></symbol>'
-+'<symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2.5"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21"/></symbol>'
-+'<symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11 3.2 12.6 7.6 17 9.2l-4.4 1.6L11 15.2 9.4 10.8 5 9.2l4.4-1.6z"/><path d="m18 14.2.9 2.4 2.4.9-2.4.9-.9 2.4-.9-2.4-2.4-.9 2.4-.9z"/></symbol>'
-+'<symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7.2" width="18" height="12.6" rx="2.4"/><path d="M9 7.2V5.6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.6M3 12.6h18"/></symbol>'
-+'<symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20.5l1.6-4.5A8.4 8.4 0 1 1 20.5 11.6z"/><path d="M9.2 8.3c.3-.6.5-.6.8-.6h.6c.2 0 .5 0 .7.5l.8 1.7c.1.2 0 .4-.1.6l-.6.7c-.1.2-.2.3 0 .6a7 7 0 0 0 3.1 2.7c.3.1.5.1.6 0l.8-.9c.2-.2.4-.2.6-.1l1.6.8c.3.2.4.3.4.5a1.6 1.6 0 0 1-1.6 1.5 8 8 0 0 1-8-8.2"/></symbol>'
 +'<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.2 20a5.8 5.8 0 0 1 11.6 0"/><path d="M16 5.2a3.2 3.2 0 0 1 0 5.9M17.4 20a5.9 5.9 0 0 0-1.4-3.9"/></symbol>'
-+'<symbol id="i-wrench" viewBox="0 0 24 24"><path d="M15.5 3.6a5 5 0 0 0-4.3 7.5L3.8 18.5l1.9 1.9 7.4-7.4a5 5 0 0 0 7.1-6.2l-2.8 2.8-2.6-2.6z"/></symbol>'
-+'<symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 12a7.6 7.6 0 0 1-8 7.6 8.6 8.6 0 0 1-2.7-.4L4.5 20.5l1.3-4.8A7.6 7.6 0 0 1 12.5 4.4 7.6 7.6 0 0 1 20.5 12z"/></symbol>'
-+'<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.6 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.8l5.9-.9z"/></symbol>'
-+'<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13.4 2.5 4.8 13.6h6.1l-1.3 7.9 8.6-11.1h-6.1z"/></symbol>'
-+'<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3.4 8.6 4.5-8.6 4.5-8.6-4.5z"/><path d="m3.4 12.6 8.6 4.5 8.6-4.5"/></symbol>'
++'<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></symbol>'
 +'<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.2 20 6v6c0 4.9-3.4 7.9-8 9-4.6-1.1-8-4.1-8-9V6z"/><path d="m8.8 12 2.3 2.3 4.1-4.4"/></symbol>'
++'<symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20.5l1.6-4.5A8.4 8.4 0 1 1 20.5 11.6z"/><path d="M9.2 8.3c.3-.6.5-.6.8-.6h.6c.2 0 .5 0 .7.5l.8 1.7c.1.2 0 .4-.1.6l-.6.7c-.1.2-.2.3 0 .6a7 7 0 0 0 3.1 2.7c.3.1.5.1.6 0l.8-.9c.2-.2.4-.2.6-.1l1.6.8c.3.2.4.3.4.5a1.6 1.6 0 0 1-1.6 1.5 8 8 0 0 1-8-8.2"/></symbol>'
 +'</svg>';
 document.body.insertAdjacentHTML('afterbegin',SPRITE);
 var header=document.querySelector('[data-header]');
@@ -478,8 +369,8 @@ if('IntersectionObserver' in window&&reveals.length){var io=new IntersectionObse
 document.querySelectorAll('[data-year]').forEach(function(el){el.textContent=new Date().getFullYear()});
 var current=location.pathname.split('/').pop()||'index.html';
 document.querySelectorAll('.nav-link').forEach(function(a){var href=a.getAttribute('href')||'';if(href===current)a.classList.add('is-active')});
-document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');if(id.length<2)return;var el=document.querySelector(id);if(!el)return;e.preventDefault();el.scrollIntoView({behavior:'smooth',block:'start'})})});
 })();
 </script>
+<script src="assistente.js" defer></script>
 </body>
 </html>
