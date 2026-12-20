@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Tecnologia — SERVIX</title>
-<meta name="description" content="Soluções tecnológicas da SERVIX: sites, sistemas, IA, automação e integrações." />
-<meta name="theme-color" content="#06B6D4" />
+<title>Tecnologia e IA — SERVIX</title>
+<meta name="description" content="Soluções tecnológicas da SERVIX: sites, sistemas, suporte técnico, automação, chatbots e inteligência artificial aplicada." />
+<meta name="theme-color" content="#1D4ED8" />
 <link rel="icon" type="image/png" href="https://i.postimg.cc/QxPKh1kx/83fb69c1-108b-4dad-8e00-5b7ead62e1db.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,8 +15,8 @@
 :root{
   --blue:#1D4ED8;--blue-dark:#1D3F9E;--blue-light:#3B82F6;--cyan:#06B6D4;
   --green:#16A34A;--green-light:#22C55E;--green-dark:#15803D;
-  --yellow:#EAB308;--yellow-light:#FACC15;
-  --orange:#F97316;--orange-light:#FB923C;
+  --yellow:#EAB308;
+  --orange:#F97316;
   --red:#EF4444;
   --purple:#7C3AED;--purple-light:#8B5CF6;
   --pink:#EC4899;
@@ -43,6 +43,12 @@ p:last-child{margin-bottom:0}
 .ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
 .container{width:100%;max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter);overflow-x:clip}
 .section{padding:clamp(64px,8vw,110px) 0}
+.section--soft{background:var(--bg-soft)}
+.section--dark{background:var(--bg-dark);color:#DCE7FF;position:relative;overflow:hidden}
+.section--dark::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 400px at 90% 10%,rgba(29,78,216,.25),transparent 50%),radial-gradient(600px 400px at 10% 90%,rgba(34,197,94,.15),transparent 50%);pointer-events:none}
+.section--dark .container{position:relative;z-index:2}
+.section--dark h2,.section--dark h3{color:#fff}
+.section--dark p{color:#B9C7E4}
 .site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.9);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid transparent;transition:box-shadow .3s,border-color .3s}
 .site-header.is-scrolled{box-shadow:0 6px 24px rgba(15,23,42,.07);border-bottom-color:var(--ink-200)}
 .header-inner{display:flex;align-items:center;gap:18px;height:var(--header-h)}
@@ -51,8 +57,8 @@ p:last-child{margin-bottom:0}
 .nav{margin-left:auto}
 .nav-list{display:flex;align-items:center;gap:4px}
 .nav-link{display:block;padding:10px 14px;border-radius:var(--radius-full);font-size:.93rem;font-weight:600;color:var(--ink-700);transition:all .2s}
-.nav-link:hover{color:var(--cyan);background:#ECFEFF}
-.nav-link.is-active{color:#fff;background:linear-gradient(135deg,var(--cyan),var(--blue))}
+.nav-link:hover{color:var(--blue);background:#EEF3FF}
+.nav-link.is-active{color:#fff;background:linear-gradient(135deg,var(--blue),var(--blue-dark))}
 .nav-cta{display:none}
 .header-actions{display:flex;align-items:center;gap:8px;margin-left:8px}
 .menu-toggle{display:none;width:44px;height:44px;border-radius:12px;position:relative;margin-left:auto;border:1px solid var(--ink-200);background:#fff}
@@ -76,55 +82,66 @@ p:last-child{margin-bottom:0}
 .btn-whats{background:linear-gradient(135deg,var(--whats),var(--whats-dark));color:#fff;box-shadow:0 18px 40px rgba(37,211,102,.3)}
 .btn-whats:hover{transform:translateY(-2px)}
 .btn-light{background:#fff;color:var(--blue-dark);box-shadow:0 10px 30px rgba(15,23,42,.08)}
+.btn-outline-light{color:#fff;border-color:rgba(255,255,255,.45);background:transparent}
+.btn-outline-light:hover{background:rgba(255,255,255,.12);border-color:#fff}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;margin-bottom:18px;border-radius:var(--radius-full);font-size:.82rem;font-weight:700;text-transform:uppercase}
 .eyebrow-dot{width:7px;height:7px;border-radius:50%;background:currentColor}
-.eyebrow--cyan{background:#ECFEFF;color:#0E7490}
-.eyebrow--light{background:rgba(34,211,238,.15);color:#22D3EE}
+.eyebrow--blue{background:#EEF3FF;color:var(--blue-dark)}
+.eyebrow--light{background:rgba(255,255,255,.12);color:#DCE7FF}
+.eyebrow--light .eyebrow-dot{background:#FACC15}
 .section-head{max-width:760px;margin:0 auto clamp(40px,5vw,60px);text-align:center}
 .page-hero{padding:clamp(56px,8vw,100px) 0 clamp(40px,5vw,60px);background:
-  radial-gradient(900px 500px at 90% -10%,rgba(6,182,212,.2),transparent 60%),
-  radial-gradient(700px 500px at 5% 100%,rgba(29,78,216,.18),transparent 60%),
+  radial-gradient(900px 500px at 90% -10%,rgba(29,78,216,.18),transparent 60%),
+  radial-gradient(700px 500px at 5% 100%,rgba(6,182,212,.14),transparent 60%),
   linear-gradient(180deg,#fff,#F7F9FC);text-align:center;position:relative;overflow:hidden}
 .page-hero .container{position:relative;z-index:2;max-width:900px}
 .breadcrumb{display:inline-flex;gap:8px;font-size:.85rem;color:var(--ink-500);margin-bottom:20px}
-.breadcrumb a{color:var(--cyan);font-weight:600}
+.breadcrumb a{color:var(--blue);font-weight:600}
 .breadcrumb strong{color:var(--ink-700)}
 .page-hero h1{margin-bottom:16px}
 .page-hero p{font-size:1.05rem;max-width:680px;margin:0 auto;color:var(--ink-700)}
-.section--tech-dark{background:linear-gradient(135deg,#0B1220 0%,#122B66 50%,#1D3F9E 100%);color:#DCE7FF;position:relative;overflow:hidden}
-.section--tech-dark::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 400px at 90% 10%,rgba(6,182,212,.25),transparent 50%),radial-gradient(600px 400px at 10% 90%,rgba(139,92,246,.2),transparent 50%);pointer-events:none}
-.section--tech-dark .container{position:relative;z-index:2}
-.section--tech-dark h2,.section--tech-dark h3{color:#fff}
-.section--tech-dark p{color:#B9C7E4}
-.tech-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
-.tech-card{padding:28px 24px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;transition:transform .3s,background .3s,border-color .3s;position:relative;overflow:hidden}
-.tech-card:hover{transform:translateY(-8px);background:rgba(255,255,255,.12);border-color:var(--tc)}
-.tech-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--tc)}
-.tech-card:nth-child(7n+1){--tc:var(--cyan)}
-.tech-card:nth-child(7n+2){--tc:var(--blue-light)}
-.tech-card:nth-child(7n+3){--tc:var(--purple-light)}
-.tech-card:nth-child(7n+4){--tc:var(--pink)}
-.tech-card:nth-child(7n+5){--tc:var(--green-light)}
-.tech-card:nth-child(7n+6){--tc:var(--yellow-light)}
-.tech-card:nth-child(7n+7){--tc:var(--orange-light)}
-.tech-card .tech-ic{width:56px;height:56px;display:grid;place-items:center;border-radius:16px;background:var(--tc);color:#fff;margin-bottom:16px;box-shadow:0 8px 20px rgba(0,0,0,.2)}
-.tech-card .tech-ic .ic{width:26px;height:26px}
-.tech-card h3{font-size:1.1rem;margin-bottom:8px}
-.tech-card p{font-size:.9rem;margin:0}
-.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.feature-card{padding:28px 24px;background:#fff;border:2px solid var(--ink-100);border-radius:22px;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s}
-.feature-card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(15,23,42,.1);border-color:var(--fc)}
-.feature-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--fc)}
-.feature-card:nth-child(4n+1){--fc:var(--cyan)}
-.feature-card:nth-child(4n+2){--fc:var(--blue)}
-.feature-card:nth-child(4n+3){--fc:var(--purple)}
-.feature-card:nth-child(4n+4){--fc:var(--pink)}
-.feature-card .fc-icon{width:56px;height:56px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(135deg,var(--fc),var(--blue-light));color:#fff;margin-bottom:16px}
-.feature-card .fc-icon .ic{width:26px;height:26px}
-.feature-card h3{margin-bottom:8px}
-.feature-card p{font-size:.92rem;margin:0}
-.section--cta{background:linear-gradient(140deg,#0B1220,var(--blue-dark) 45%,var(--purple));position:relative;overflow:hidden;padding:clamp(50px,6vw,80px) 0}
-.section--cta::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 90% 10%,rgba(6,182,212,.3),transparent 45%),radial-gradient(circle at 10% 90%,rgba(139,92,246,.25),transparent 45%);pointer-events:none}
+.sol-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.sol-card{position:relative;padding:28px 24px;background:#fff;border:2px solid var(--ink-100);border-radius:22px;transition:transform .3s,box-shadow .3s,border-color .3s;overflow:hidden}
+.sol-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--sc1),var(--sc2))}
+.sol-card:hover{transform:translateY(-8px);box-shadow:0 24px 50px rgba(15,23,42,.12);border-color:var(--sc1)}
+.sol-card:nth-child(6n+1){--sc1:var(--blue);--sc2:var(--cyan)}
+.sol-card:nth-child(6n+2){--sc1:var(--purple);--sc2:var(--pink)}
+.sol-card:nth-child(6n+3){--sc1:var(--green);--sc2:var(--cyan)}
+.sol-card:nth-child(6n+4){--sc1:var(--yellow);--sc2:var(--orange)}
+.sol-card:nth-child(6n+5){--sc1:var(--red);--sc2:var(--pink)}
+.sol-card:nth-child(6n+6){--sc1:var(--orange);--sc2:var(--yellow)}
+.sol-card .cat-icon{width:56px;height:56px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(135deg,var(--sc1),var(--sc2));color:#fff;margin-bottom:18px}
+.sol-card .cat-icon .ic{width:26px;height:26px}
+.sol-card h3{margin-bottom:12px}
+.sol-card ul{display:grid;gap:8px}
+.sol-card ul li{display:flex;align-items:center;gap:8px;font-size:.9rem;color:var(--ink-700)}
+.sol-card ul li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sc1);flex-shrink:0}
+.ia-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,5vw,64px);align-items:center}
+.ia-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ia-list li{display:flex;align-items:center;gap:12px;padding:14px 16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;font-size:.9rem;font-weight:600;color:#E5EDFF;transition:transform .2s,background .2s}
+.ia-list li:hover{transform:translateX(4px);background:rgba(255,255,255,.12)}
+.ia-list li:nth-child(6n+1){border-left:3px solid var(--blue)}
+.ia-list li:nth-child(6n+2){border-left:3px solid var(--green)}
+.ia-list li:nth-child(6n+3){border-left:3px solid var(--yellow)}
+.ia-list li:nth-child(6n+4){border-left:3px solid var(--orange)}
+.ia-list li:nth-child(6n+5){border-left:3px solid var(--purple)}
+.ia-list li:nth-child(6n+6){border-left:3px solid var(--cyan)}
+.ia-list .ic{width:18px;height:18px;color:#7EA6FF}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.step{position:relative;padding:32px 24px;background:#fff;border:2px solid var(--ink-100);border-radius:22px;transition:transform .3s,box-shadow .3s,border-color .3s;overflow:hidden}
+.step::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--st-color)}
+.step:hover{transform:translateY(-6px);border-color:var(--st-color);box-shadow:0 20px 40px rgba(15,23,42,.1)}
+.step:nth-child(1){--st-color:var(--blue)}
+.step:nth-child(2){--st-color:var(--green)}
+.step:nth-child(3){--st-color:var(--yellow)}
+.step:nth-child(4){--st-color:var(--red)}
+.step-number{position:absolute;top:20px;right:22px;font-size:2.4rem;font-weight:800;color:var(--st-color);opacity:.18;line-height:1}
+.step-icon{width:52px;height:52px;display:grid;place-items:center;border-radius:16px;background:var(--st-color);color:#fff;margin-bottom:18px}
+.step-icon .ic{width:24px;height:24px}
+.step h3{margin-bottom:8px}
+.step p{font-size:.92rem;margin:0}
+.section--cta{background:linear-gradient(140deg,var(--blue-dark),var(--blue) 45%,var(--purple));position:relative;overflow:hidden;padding:clamp(50px,6vw,80px) 0}
+.section--cta::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 90% 10%,rgba(250,204,21,.25),transparent 45%),radial-gradient(circle at 10% 90%,rgba(34,197,94,.2),transparent 45%);pointer-events:none}
 .section--cta .container{position:relative;z-index:2}
 .cta-box{max-width:760px;margin:0 auto;text-align:center}
 .cta-box h2{color:#fff;margin-bottom:14px}
@@ -147,12 +164,9 @@ p:last-child{margin-bottom:0}
 .footer-legal a:hover{color:#fff}
 .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.3,1) var(--d,0s),transform .7s cubic-bezier(.2,.7,.3,1) var(--d,0s)}
 .js .reveal.is-in{opacity:1;transform:none}
-:focus-visible{outline:3px solid var(--cyan);outline-offset:2px;border-radius:6px}
-
-@media (max-width:1024px){
-  .footer-top{grid-template-columns:1fr 1fr;gap:32px}
-  .feature-grid{grid-template-columns:repeat(2,1fr)}
-}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
+@media (max-width:1024px){.sol-grid{grid-template-columns:repeat(2,1fr)}.footer-top{grid-template-columns:1fr 1fr;gap:32px}}
+@media (max-width:900px){.ia-grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:860px){
   :root{--header-h:64px}
   .header-actions{display:none}
@@ -174,11 +188,12 @@ p:last-child{margin-bottom:0}
   :root{--gutter:18px}
   .section{padding:48px 0}
   .section-head{margin-bottom:32px}
-  .feature-grid{grid-template-columns:1fr}
-  .tech-grid{grid-template-columns:1fr;gap:14px}
-  .tech-card,.feature-card{padding:22px 18px;border-radius:18px}
-  .tech-ic,.fc-icon{width:46px;height:46px;border-radius:14px;margin-bottom:14px}
-  .tech-ic .ic,.fc-icon .ic{width:22px;height:22px}
+  .sol-grid,.ia-list,.steps{grid-template-columns:1fr}
+  .sol-card,.step{padding:22px 18px;border-radius:18px}
+  .cat-icon,.step-icon{width:46px;height:46px;border-radius:14px}
+  .cat-icon .ic,.step-icon .ic{width:22px;height:22px}
+  .step-number{font-size:1.8rem;top:16px;right:16px}
+  .ia-list li{padding:12px 14px;font-size:.85rem}
   .page-hero{padding:44px 0 36px}
   .cta-actions{flex-direction:column}
   .cta-actions .btn{width:100%}
@@ -238,96 +253,126 @@ p:last-child{margin-bottom:0}
   <section class="page-hero">
     <div class="container">
       <nav class="breadcrumb"><a href="index.html">Início</a> <span>/</span> <strong>Tecnologia</strong></nav>
-      <span class="eyebrow eyebrow--cyan"><span class="eyebrow-dot"></span> Soluções tecnológicas</span>
-      <h1>Transforme ideias em <span style="background:linear-gradient(100deg,var(--cyan),var(--blue),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent;">soluções digitais.</span></h1>
-      <p>Do site institucional ao sistema completo com inteligência artificial, a SERVIX desenvolve a tecnologia que o seu negócio precisa.</p>
+      <span class="eyebrow eyebrow--blue"><span class="eyebrow-dot"></span> Tecnologia e IA</span>
+      <h1>Tecnologia que <span style="background:linear-gradient(100deg,var(--blue),var(--purple),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent;">resolve de verdade</span></h1>
+      <p>Sites, sistemas, suporte técnico, automação e inteligência artificial aplicada ao seu negócio.</p>
     </div>
   </section>
 
-  <section class="section section--tech-dark" id="servicos-tech">
+  <section class="section" id="solucoes">
     <div class="container">
       <header class="section-head reveal">
-        <span class="eyebrow eyebrow--light"><span class="eyebrow-dot"></span> Nossas soluções</span>
-        <h2>O que desenvolvemos</h2>
-        <p>Soluções tecnológicas sob medida para pessoas e empresas.</p>
+        <span class="eyebrow eyebrow--blue"><span class="eyebrow-dot"></span> Soluções tecnológicas</span>
+        <h2>Do site ao sistema, com IA onde faz sentido</h2>
+        <p>Desenvolvemos soluções sob medida para pessoas e empresas.</p>
       </header>
-      <div class="tech-grid">
-        <article class="tech-card reveal">
-          <span class="tech-ic"><svg class="ic"><use href="#i-code"/></svg></span>
-          <h3>💻 Criação de sites</h3>
-          <p>Sites institucionais, landing pages, portfólios e lojas virtuais.</p>
+      <div class="sol-grid">
+        <article class="sol-card reveal">
+          <span class="cat-icon"><svg class="ic"><use href="#i-code"/></svg></span>
+          <h3>Desenvolvimento de sites</h3>
+          <ul>
+            <li>Sites institucionais</li>
+            <li>Landing pages</li>
+            <li>Portfólios e catálogos</li>
+            <li>Otimização e performance</li>
+          </ul>
         </article>
-        <article class="tech-card reveal" style="--d:.06s">
-          <span class="tech-ic"><svg class="ic"><use href="#i-cpu"/></svg></span>
-          <h3>⚙️ Sistemas web</h3>
-          <p>Sistemas personalizados, administrativos e sob medida para o seu negócio.</p>
+        <article class="sol-card reveal" style="--d:.06s">
+          <span class="cat-icon"><svg class="ic"><use href="#i-cpu"/></svg></span>
+          <h3>Sistemas e integrações</h3>
+          <ul>
+            <li>Sistemas web sob medida</li>
+            <li>APIs e integrações</li>
+            <li>Dashboards e relatórios</li>
+            <li>Automação de rotinas</li>
+          </ul>
         </article>
-        <article class="tech-card reveal" style="--d:.12s">
-          <span class="tech-ic"><svg class="ic"><use href="#i-sparkles"/></svg></span>
-          <h3>🤖 Inteligência Artificial</h3>
-          <p>IA aplicada, IA generativa e automação inteligente de processos.</p>
+        <article class="sol-card reveal" style="--d:.12s">
+          <span class="cat-icon"><svg class="ic"><use href="#i-shield"/></svg></span>
+          <h3>Suporte técnico</h3>
+          <ul>
+            <li>Suporte remoto</li>
+            <li>Manutenção de sites</li>
+            <li>Backup e segurança</li>
+            <li>Monitoramento</li>
+          </ul>
         </article>
-        <article class="tech-card reveal" style="--d:.18s">
-          <span class="tech-ic"><svg class="ic"><use href="#i-chat"/></svg></span>
-          <h3>💬 Chatbots</h3>
-          <p>Atendimento automatizado 24/7 com assistentes virtuais inteligentes.</p>
+        <article class="sol-card reveal" style="--d:.18s">
+          <span class="cat-icon"><svg class="ic"><use href="#i-sparkles"/></svg></span>
+          <h3>Automação</h3>
+          <ul>
+            <li>Fluxos automáticos</li>
+            <li>Integração entre ferramentas</li>
+            <li>Rotinas agendadas</li>
+            <li>Notificações inteligentes</li>
+          </ul>
         </article>
-        <article class="tech-card reveal" style="--d:.24s">
-          <span class="tech-ic"><svg class="ic"><use href="#i-link"/></svg></span>
-          <h3>🔗 APIs e integrações</h3>
-          <p>Conectamos sistemas, automatizamos fluxos e integramos serviços.</p>
+        <article class="sol-card reveal" style="--d:.24s">
+          <span class="cat-icon"><svg class="ic"><use href="#i-chat"/></svg></span>
+          <h3>Chatbots e atendimento</h3>
+          <ul>
+            <li>Chatbots no WhatsApp</li>
+            <li>Assistentes virtuais</li>
+            <li>Atendimento automatizado</li>
+            <li>Triagem e encaminhamento</li>
+          </ul>
         </article>
-        <article class="tech-card reveal" style="--d:.3s">
-          <span class="tech-ic"><svg class="ic"><use href="#i-star"/></svg></span>
-          <h3>📊 Sistemas administrativos</h3>
-          <p>Gestão de dados, planilhas automatizadas e processos internos.</p>
-        </article>
-        <article class="tech-card reveal" style="--d:.36s">
-          <span class="tech-ic"><svg class="ic"><use href="#i-bolt"/></svg></span>
-          <h3>🚀 Automação</h3>
-          <p>Automatize tarefas repetitivas e ganhe produtividade no dia a dia.</p>
+        <article class="sol-card reveal" style="--d:.3s">
+          <span class="cat-icon"><svg class="ic"><use href="#i-palette"/></svg></span>
+          <h3>Design e presença digital</h3>
+          <ul>
+            <li>Identidade visual</li>
+            <li>Redes sociais</li>
+            <li>Criação de conteúdo</li>
+            <li>Campanhas online</li>
+          </ul>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="section" id="ia">
+  <section class="section section--dark" id="ia">
+    <div class="container">
+      <div class="ia-grid">
+        <div class="reveal">
+          <span class="eyebrow eyebrow--light"><span class="eyebrow-dot"></span> Inteligência Artificial</span>
+          <h2>IA aplicada para resolver problemas reais</h2>
+          <p>Usamos inteligência artificial onde ela gera resultado: atendimento, automação, conteúdo e análise.</p>
+          <a class="btn btn-light btn-lg" href="equipe.html" style="margin-top:10px">Solicitar proposta <svg class="ic"><use href="#i-arrow"/></svg></a>
+          <p style="margin-top:20px;font-size:.85rem;font-style:italic;color:#8FA6CC">Cada projeto é personalizado para a necessidade do cliente.</p>
+        </div>
+        <ul class="ia-list reveal" style="--d:.12s">
+          <li><svg class="ic"><use href="#i-sparkles"/></svg> Automação de processos</li>
+          <li><svg class="ic"><use href="#i-chat"/></svg> Chatbots e assistentes</li>
+          <li><svg class="ic"><use href="#i-target"/></svg> Atendimento automatizado</li>
+          <li><svg class="ic"><use href="#i-layers"/></svg> IA generativa aplicada</li>
+          <li><svg class="ic"><use href="#i-cpu"/></svg> Análise de dados</li>
+          <li><svg class="ic"><use href="#i-bolt"/></svg> Integração com sistemas</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft">
     <div class="container">
       <header class="section-head reveal">
-        <span class="eyebrow eyebrow--cyan"><span class="eyebrow-dot"></span> Inteligência Artificial</span>
-        <h2>IA aplicada ao seu negócio</h2>
-        <p>A inteligência artificial pode transformar a forma como você atende, vende e trabalha.</p>
+        <span class="eyebrow eyebrow--blue"><span class="eyebrow-dot"></span> Como funciona</span>
+        <h2>Um processo simples para o seu projeto</h2>
       </header>
-      <div class="feature-grid">
-        <article class="feature-card reveal">
-          <span class="fc-icon"><svg class="ic"><use href="#i-sparkles"/></svg></span>
-          <h3>Automação de tarefas</h3>
-          <p>Elimine tarefas manuais repetitivas com fluxos automatizados.</p>
-        </article>
-        <article class="feature-card reveal" style="--d:.06s">
-          <span class="fc-icon"><svg class="ic"><use href="#i-chat"/></svg></span>
-          <h3>Atendimento 24/7</h3>
-          <p>Chatbots e assistentes virtuais que atendem quando você não pode.</p>
-        </article>
-        <article class="feature-card reveal" style="--d:.12s">
-          <span class="fc-icon"><svg class="ic"><use href="#i-target"/></svg></span>
-          <h3>Análise inteligente</h3>
-          <p>Extraia insights dos seus dados com IA generativa aplicada.</p>
-        </article>
-        <article class="feature-card reveal" style="--d:.18s">
-          <span class="fc-icon"><svg class="ic"><use href="#i-cpu"/></svg></span>
-          <h3>Sistemas com IA</h3>
-          <p>Desenvolvemos sistemas personalizados com IA integrada.</p>
-        </article>
-      </div>
+      <ol class="steps">
+        <li class="step reveal"><span class="step-number">1</span><div class="step-icon"><svg class="ic"><use href="#i-chat"/></svg></div><h3>Você conta o que precisa</h3><p>Descreva o desafio, serviço ou projeto.</p></li>
+        <li class="step reveal" style="--d:.08s"><span class="step-number">2</span><div class="step-icon"><svg class="ic"><use href="#i-target"/></svg></div><h3>Analisamos e propomos</h3><p>A SERVIX entende o contexto e apresenta uma proposta sob medida.</p></li>
+        <li class="step reveal" style="--d:.16s"><span class="step-number">3</span><div class="step-icon"><svg class="ic"><use href="#i-rocket"/></svg></div><h3>Executamos</h3><p>Desenvolvimento, automação, IA ou design.</p></li>
+        <li class="step reveal" style="--d:.24s"><span class="step-number">4</span><div class="step-icon"><svg class="ic"><use href="#i-shield"/></svg></div><h3>Acompanhamos</h3><p>Suporte contínuo, ajustes e evolução do projeto.</p></li>
+      </ol>
     </div>
   </section>
 
   <section class="section--cta">
     <div class="container">
       <div class="cta-box reveal">
-        <h2>Pronto para transformar sua ideia em código?</h2>
-        <p>Fale com a SERVIX e descubra como a tecnologia pode impulsionar o seu negócio.</p>
+        <h2>Quer tecnologia e IA no seu negócio?</h2>
+        <p>Fale com a SERVIX e receba uma proposta personalizada.</p>
         <div class="cta-actions">
           <a class="btn btn-light btn-lg" href="equipe.html">Falar com a equipe <svg class="ic"><use href="#i-arrow"/></svg></a>
           <a class="btn btn-whats btn-lg" href="https://wa.me/5511913031275" target="_blank" rel="noopener">
@@ -366,15 +411,14 @@ p:last-child{margin-bottom:0}
       <nav class="footer-col"><h4>Categorias</h4><ul>
         <li><a href="servicos.html#casa">Serviços presenciais</a></li>
         <li><a href="tecnologia.html">Tecnologia</a></li>
-        <li><a href="#ia">Inteligência Artificial</a></li>
+        <li><a href="tecnologia.html#ia">Inteligência Artificial</a></li>
         <li><a href="empresas.html">Serviços empresariais</a></li>
       </ul></nav>
-      <div class="footer-col">
-       
-        <ul>
-          
-        </ul>
-      </div>
+      <div class="footer-col"><h4>Atendimento</h4><ul>
+        <li><a href="equipe.html">Falar com a equipe</a></li>
+        <li><a href="https://wa.me/5511913031275" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="sobre.html#profissionais">Seja um profissional</a></li>
+      </ul></div>
     </div>
     <div class="footer-bottom">
       <p>&copy; <span data-year>2025</span> SERVIX. Todos os direitos reservados.</p>
@@ -397,10 +441,12 @@ var SPRITE='<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hi
 +'<symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2.5"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21"/></symbol>'
 +'<symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11 3.2 12.6 7.6 17 9.2l-4.4 1.6L11 15.2 9.4 10.8 5 9.2l4.4-1.6z"/><path d="m18 14.2.9 2.4 2.4.9-2.4.9-.9 2.4-.9-2.4-2.4-.9 2.4-.9z"/></symbol>'
 +'<symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 12a7.6 7.6 0 0 1-8 7.6 8.6 8.6 0 0 1-2.7-.4L4.5 20.5l1.3-4.8A7.6 7.6 0 0 1 12.5 4.4 7.6 7.6 0 0 1 20.5 12z"/></symbol>'
++'<symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 1 9-9c0 2.3-1.9 3.2-3.2 3.2h-1.4a1.8 1.8 0 0 0-1.3 3c.5.5.2 1.4-.5 1.8-.6.4-1.6.5-2.6.5z"/><circle cx="7.6" cy="12.4" r="1.1"/><circle cx="9.9" cy="8.4" r="1.1"/><circle cx="14.6" cy="8.4" r="1.1"/></symbol>'
++'<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.2 20 6v6c0 4.9-3.4 7.9-8 9-4.6-1.1-8-4.1-8-9V6z"/><path d="m8.8 12 2.3 2.3 4.1-4.4"/></symbol>'
 +'<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></symbol>'
-+'<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.6 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.8l5.9-.9z"/></symbol>'
++'<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3.4 8.6 4.5-8.6 4.5-8.6-4.5z"/><path d="m3.4 12.6 8.6 4.5 8.6-4.5"/></symbol>'
 +'<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13.4 2.5 4.8 13.6h6.1l-1.3 7.9 8.6-11.1h-6.1z"/></symbol>'
-+'<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>'
++'<symbol id="i-rocket" viewBox="0 0 24 24"><path d="M14 3.5c3.5 0 6.5 3 6.5 6.5L14.5 16 8 9.5z"/><path d="M8 9.5 3.5 12 6 14.5M14.5 16l-2.5 4.5L9.5 18"/><circle cx="14.5" cy="9.5" r="1.5"/></symbol>'
 +'<symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20.5l1.6-4.5A8.4 8.4 0 1 1 20.5 11.6z"/><path d="M9.2 8.3c.3-.6.5-.6.8-.6h.6c.2 0 .5 0 .7.5l.8 1.7c.1.2 0 .4-.1.6l-.6.7c-.1.2-.2.3 0 .6a7 7 0 0 0 3.1 2.7c.3.1.5.1.6 0l.8-.9c.2-.2.4-.2.6-.1l1.6.8c.3.2.4.3.4.5a1.6 1.6 0 0 1-1.6 1.5 8 8 0 0 1-8-8.2"/></symbol>'
 +'</svg>';
 document.body.insertAdjacentHTML('afterbegin',SPRITE);
@@ -423,5 +469,6 @@ var current=location.pathname.split('/').pop()||'index.html';
 document.querySelectorAll('.nav-link').forEach(function(a){var href=a.getAttribute('href')||'';if(href===current)a.classList.add('is-active')});
 })();
 </script>
+<script src="assistente.js" defer></script>
 </body>
 </html>
