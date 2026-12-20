@@ -179,7 +179,6 @@ p:last-child{margin-bottom:0}
 .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.3,1) var(--d,0s),transform .7s cubic-bezier(.2,.7,.3,1) var(--d,0s)}
 .js .reveal.is-in{opacity:1;transform:none}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
-
 @media (max-width:1024px){.sol-grid,.why-grid{grid-template-columns:repeat(2,1fr)}.footer-top{grid-template-columns:1fr 1fr;gap:32px}}
 @media (max-width:900px){.contract-grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:860px){
@@ -452,12 +451,11 @@ p:last-child{margin-bottom:0}
         <li><a href="tecnologia.html#ia">Inteligência Artificial</a></li>
         <li><a href="empresas.html">Serviços empresariais</a></li>
       </ul></nav>
-      <div class="footer-col">
-        
-        <ul>
-          
-        </ul>
-      </div>
+      <div class="footer-col"><h4>Atendimento</h4><ul>
+        <li><a href="equipe.html">Falar com a equipe</a></li>
+        <li><a href="https://wa.me/5511913031275" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="sobre.html#profissionais">Seja um profissional</a></li>
+      </ul></div>
     </div>
     <div class="footer-bottom">
       <p>&copy; <span data-year>2025</span> SERVIX. Todos os direitos reservados.</p>
@@ -515,5 +513,6 @@ var current=location.pathname.split('/').pop()||'index.html';
 document.querySelectorAll('.nav-link').forEach(function(a){var href=a.getAttribute('href')||'';if(href===current)a.classList.add('is-active')});
 })();
 </script>
+<script src="assistente.js" defer></script>
 </body>
 </html>
